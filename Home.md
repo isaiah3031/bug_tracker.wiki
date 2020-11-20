@@ -7,7 +7,7 @@ Welcome to the bug_tracker wiki!
 BugTracker Live
 
 * [MVP List](https://github.com/isaiah3031/bug_tracker/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/isaiah3031/bug_tracker/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
