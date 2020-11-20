@@ -10,5 +10,5 @@ BugTracker Live
 * [Schema](https://github.com/isaiah3031/bug_tracker/wiki/Schema)
 * [Sample State](https://github.com/isaiah3031/bug_tracker/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/isaiah3031/bug_tracker/wiki/Frontend-Routes)
-* Backend routes
+* [Backend Routes](https://github.com/isaiah3031/bug_tracker/wiki/Backend-Routes)
 
