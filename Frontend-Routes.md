@@ -1,0 +1,19 @@
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/projects`
+  * `ProjectIndex`
+    * `ProjectIndexItem`
+* `/projects/new`
+  * `ProjectForm`
+* `/project/:project_id/stories`
+  * `StoryForm`
+  * `StoryIndex`
+    * `StoryIndexItem`
+* `/project/:project_id/stories/:story_id`
+   * `CommentForm`
+   * `CommentIndex`
+     * `CommentIndexItem`
