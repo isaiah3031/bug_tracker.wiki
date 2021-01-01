@@ -4,7 +4,7 @@ Welcome to the bug_tracker wiki!
 
 ***
 
-BugTracker Live
+[BugTracker Live](https://pacific-oasis-99959.herokuapp.com/#/)
 
 * [MVP List](https://github.com/isaiah3031/bug_tracker/wiki/MVP-List)
 * [Schema](https://github.com/isaiah3031/bug_tracker/wiki/Schema)
