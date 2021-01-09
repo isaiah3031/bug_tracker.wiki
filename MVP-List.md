@@ -14,14 +14,8 @@
     * Users can view a project's stories by clicking the project
 
 5. Story Workflow
-    * Stories without an estimate have an estimate prompt
-    * Stories in the backlog with an estimate have a start button
     * The person who clicks start becomes a story owner
     * Started stories have a finish button
-    * After a story is finished it displays a deliver button
-    * After a story is delivered it displays Accept and Reject buttons
-    * The user who rejects a story must include a comment
-    * If Accept is clicked the story status changes to done.
 
 6. Drag and Drop Prioritization
     * Dragging a story up or down changes its prioritization
